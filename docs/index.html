@@ -2,33 +2,91 @@
 <html lang="fr" prefix="og: https://ogp.me/ns#">
 <head>
 <meta charset="UTF-8">
-<title>Check! Games!, télécharge le jeu de cartes camerounais</title>
+<title>Check! Games!, le jeu de cartes camerounais</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Assieds-toi, on distribue. En ligne, entre amis ou en solo. Gratuit sur Android, tablette et PC.">
+<meta name="description" content="Joue en ligne, entre amis ou en solo. Gratuit sur Android, tablette et PC.">
 <meta name="theme-color" content="#161f45">
+<link rel="canonical" href="https://tsefackdev.github.io/check_games-releases/">
+<link rel="icon" href="img/icone.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Check! Games!">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:url" content="https://tsefackdev.github.io/check_games-releases/">
-<meta property="og:title" content="Check! Games!, télécharge le jeu de cartes camerounais">
-<meta property="og:description" content="Assieds-toi, on distribue. En ligne, entre amis ou en solo. Gratuit sur Android, tablette et PC.">
-<meta property="og:image" content="https://tsefackdev.github.io/check_games-releases/apercu.jpg">
+<meta property="og:title" content="Check! Games!, le jeu de cartes camerounais">
+<meta property="og:description" content="Joue en ligne, entre amis ou en solo. Gratuit sur Android, tablette et PC.">
+<meta property="og:image" content="https://tsefackdev.github.io/check_games-releases/apercu-2.jpg">
 <meta property="og:image:type" content="image/jpeg">
-<meta property="og:image:width" content="1280">
-<meta property="og:image:height" content="640">
-<meta property="og:image:alt" content="Check! Games!, le jeu de cartes camerounais, sur deux téléphones">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Trois écrans de Check! Games! : l'accueil, une partie en cours et le choix du personnage">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://tsefackdev.github.io/check_games-releases/apercu.jpg">
-<!-- Les applications lisent l'aperçu ci-dessus ; les visiteurs vont à la dernière version. -->
-<script>location.replace("https://github.com/TSEFACKDEV/check_games-releases/releases/latest")</script>
+<meta name="twitter:image" content="https://tsefackdev.github.io/check_games-releases/apercu-2.jpg">
 <style>
-body{margin:0;min-height:100vh;display:grid;place-content:center;justify-items:center;gap:20px;padding:20px;box-sizing:border-box;background:#161f45;color:#fff5df;font:700 18px system-ui,sans-serif;text-align:center}
-img{width:min(100%,640px);height:auto;border-radius:16px}
-a{background:#1f8a5b;color:#fff5df;padding:16px 28px;border-radius:14px;text-decoration:none}
+@font-face{font-family:Titre;src:url(img/BowlbyOne-Regular.ttf) format("truetype");font-display:swap}
+@font-face{font-family:Texte;src:url(img/Barlow-Medium.ttf) format("truetype");font-weight:500;font-display:swap}
+@font-face{font-family:Texte;src:url(img/Barlow-Bold.ttf) format("truetype");font-weight:700;font-display:swap}
+*{box-sizing:border-box;margin:0}
+body{background:#161f45;color:#fff5df;font:500 18px/1.5 Texte,system-ui,sans-serif}
+body::before{content:"";display:block;height:10px;background:repeating-linear-gradient(90deg,#f7b92b 0 26px,#c8202f 26px 52px,#1f8a5b 52px 78px,#fff5df 78px 104px)}
+main{max-width:1080px;margin:auto;padding:40px 20px 56px}
+h1,h2{font-family:Titre,system-ui,sans-serif;font-weight:400;color:#f7b92b;line-height:1.05;text-wrap:balance}
+h1{font-size:clamp(46px,9vw,84px)}h2{font-size:28px;margin-bottom:16px}
+.haut{display:grid;grid-template-columns:1.15fr 1fr;gap:48px;align-items:center}
+.haut p{font-size:21px;margin:18px 0 26px;max-width:30ch}
+.haut .tel{justify-self:center;width:min(100%,290px)}
+.tel{display:block;width:100%;height:auto;border:9px solid #080c20;border-radius:38px;background:#080c20}
+.b{display:inline-block;padding:15px 26px;border-radius:14px;font:700 19px Texte,system-ui,sans-serif;text-decoration:none;border:0;cursor:pointer;margin:0 8px 12px 0}
+.v{background:#1f8a5b;color:#fff}.j{background:#f7b92b;color:#161f45}.t{background:#33458c;color:#fff5df}
+.b:hover{filter:brightness(1.1)}.b:focus-visible,a:focus-visible{outline:3px solid #fff5df;outline-offset:3px}
+section{margin-top:64px}
+.ecrans{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+figure{text-align:center}figcaption{margin-top:12px;font-weight:700}
+ol{padding-left:24px}li{margin:8px 0}a{color:#ffd873}
+.bas{margin-top:56px;color:#c4cdee;font-size:16px}
+@media(max-width:760px){.haut{grid-template-columns:1fr;gap:32px}.b{display:block;width:100%;text-align:center;margin-right:0}
+.ecrans{grid-template-columns:repeat(3,72%);overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;margin:0 -20px;padding:0 20px 8px}figure{scroll-snap-align:center}}
 </style>
 </head>
 <body>
-<img src="apercu.jpg" width="1280" height="640" alt="Check! Games!, le jeu de cartes camerounais">
-<a href="https://github.com/TSEFACKDEV/check_games-releases/releases/latest">Ouvrir la page de téléchargement</a>
+<main>
+<div class="haut">
+<div>
+<h1>Check! Games!</h1>
+<p>Le jeu de cartes camerounais. En ligne, entre amis ou en solo, gratuitement.</p>
+<a class="b v" href="https://github.com/TSEFACKDEV/check_games-releases/releases/latest/download/CheckGames.apk">Télécharger pour Android</a>
+<a class="b j" href="https://check-games.duckdns.org">Jouer sur le site</a>
+<button class="b t" id="partager" type="button">Partager le jeu</button>
+</div>
+<img class="tel" src="img/partie.gif" width="340" height="736" alt="Une partie en cours : les cartes sont distribuées puis jouées">
+</div>
+<section>
+<h2>Dans le jeu</h2>
+<div class="ecrans">
+<figure><img class="tel" src="img/table.jpg" width="620" height="1342" alt="Table de jeu où une joueuse crie CHECK" loading="lazy"><figcaption>Crie CHECK à ta dernière carte</figcaption></figure>
+<figure><img class="tel" src="img/solo.jpg" width="620" height="1342" alt="Parcours solo à travers les villes du Cameroun" loading="lazy"><figcaption>Traverse le Cameroun en solo</figcaption></figure>
+<figure><img class="tel" src="img/style.jpg" width="620" height="1342" alt="Choix du personnage" loading="lazy"><figcaption>Choisis ta tête</figcaption></figure>
+</div>
+</section>
+<section>
+<h2>Installer sur Android</h2>
+<ol>
+<li>Télécharge le fichier et ouvre-le.</li>
+<li>Autorise l'installation si Android le demande.</li>
+<li>Choisis un pseudo et un code secret, et joue.</li>
+</ol>
+<p style="margin-top:14px">Tu as la 1.4.1 ou une version plus ancienne ? Crée d'abord un compte en ligne pour garder ta progression, puis désinstalle-la avant d'installer la nouvelle.</p>
+<p style="margin-top:14px">Sur iPhone et sur ordinateur, joue directement sur <a href="https://check-games.duckdns.org">le site</a>.</p>
+</section>
+<p class="bas"><a href="https://github.com/TSEFACKDEV/check_games-releases/releases/latest">Notes de version et autres fichiers</a></p>
+</main>
+<script>
+const bouton=document.getElementById("partager"),lien="https://tsefackdev.github.io/check_games-releases/";
+bouton.onclick=async()=>{
+  try{
+    if(navigator.share)await navigator.share({title:"Check! Games!",text:"Viens jouer à Check! Games!, le jeu de cartes camerounais.",url:lien});
+    else{await navigator.clipboard.writeText(lien);bouton.textContent="Lien copié"}
+  }catch(e){if(e.name!=="AbortError")prompt("Copie ce lien :",lien)}
+};
+</script>
 </body>
 </html>
