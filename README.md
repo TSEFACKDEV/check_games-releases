@@ -31,9 +31,10 @@
 
 <p align="center"><img src="https://raw.githubusercontent.com/TSEFACKDEV/check_games-releases/main/images/ecrans.png" alt="Parcours du Cameroun, table de jeu, choix du style et lexique du mboa" width="100%"></p>
 
-| 🌍 En ligne | 📶 Même Wi-Fi | 🤖 Solo | 🏆 Entre amis |
-|---|---|---|---|
-| Un bouton, et on te trouve une table | Plusieurs téléphones, sans Internet | 12 villes, plus de dix modes | Clubs, tournois et classement |
+- 🌍 **En ligne** : un bouton, et on te trouve une table.
+- 📶 **Même Wi-Fi** : plusieurs téléphones, sans Internet.
+- 🤖 **Solo** : 12 villes et plus de dix modes.
+- 🏆 **Entre amis** : clubs, tournois et classement.
 
 <p align="center"><img src="https://raw.githubusercontent.com/TSEFACKDEV/check_games-releases/main/images/grand.png" alt="La table de jeu sur ordinateur" width="100%"></p>
 
